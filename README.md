@@ -61,3 +61,4 @@ on the backend is already configured to allow `localhost:5173`.
 - Chat replies are simulated (randomly picked canned responses) rather than
   a real messaging backend.
 - Payment is mocked — no real payment gateway is wired up.
+"# shopping" 
